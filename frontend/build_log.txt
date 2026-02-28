@@ -1,0 +1,83 @@
+﻿
+> deepindex-landing@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 18 modules transformed.
+node.exe : [31mΓ£ù[39m 
+Build failed in 1.96s
+At C:\Program 
+Files\nodejs\npm.ps1:29 
+char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([31mΓ£  
+  ù[39m Build failed in 1   
+ .96s:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[31merror during build:
+[31m[vite:css] [postcss] E:/
+projects/advance-node/deepind
+ex-landing/src/index.css:27:5
+: The 
+`ease-[cubic-bezier(0.25,` 
+class does not exist. If 
+`ease-[cubic-bezier(0.25,` 
+is a custom class, make sure 
+it is defined within a 
+`@layer` directive.[31m
+file: [36mE:/projects/advanc
+e-node/deepindex-landing/src/
+index.css:27:4[31m
+    at Input.error (E:\projec
+ts\advance-node\deepindex-lan
+ding\node_modules\postcss\lib
+\input.js:135:16)
+    at AtRule.error (E:\proje
+cts\advance-node\deepindex-la
+nding\node_modules\postcss\li
+b\node.js:146:32)
+    at processApply (E:\proje
+cts\advance-node\deepindex-la
+nding\node_modules\tailwindcs
+s\lib\lib\expandApplyAtRules.
+js:380:29)
+    at E:\projects\advance-no
+de\deepindex-landing\node_mod
+ules\tailwindcss\lib\lib\expa
+ndApplyAtRules.js:551:9
+    at E:\projects\advance-no
+de\deepindex-landing\node_mod
+ules\tailwindcss\lib\processT
+ailwindFeatures.js:55:50
+    at async plugins (E:\proj
+ects\advance-node\deepindex-l
+anding\node_modules\tailwindc
+ss\lib\plugin.js:38:17)
+    at async 
+LazyResult.runAsync (E:\proje
+cts\advance-node\deepindex-la
+nding\node_modules\postcss\li
+b\lazy-result.js:293:11)
+    at async runPostCSS (file
+:///E:/projects/advance-node/
+deepindex-landing/node_module
+s/vite/dist/node/chunks/confi
+g.js:30145:19)
+    at async compilePostCSS (
+file:///E:/projects/advance-n
+ode/deepindex-landing/node_mo
+dules/vite/dist/node/chunks/c
+onfig.js:30129:6)
+    at async compileCSS (file
+:///E:/projects/advance-node/
+deepindex-landing/node_module
+s/vite/dist/node/chunks/confi
+g.js:30059:26)[39m
